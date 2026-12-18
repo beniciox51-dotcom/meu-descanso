@@ -6,16 +6,49 @@
   <link rel="manifest" href="manifest.webmanifest"><title>Meu Descanso</title>
   <style>
     :root{color-scheme:dark;--bg:#0b1020;--panel:#141c2e;--line:#26334b;--muted:#9aa8bf;--text:#f4f7fc;--accent:#71e0bd;--blue:#83a9ff}
-    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1b3150 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.5 system-ui,Segoe UI,Arial,sans-serif}
-    .wrap{max-width:1100px;margin:auto;padding:28px 18px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#71e0bd,#83a9ff);display:grid;place-items:center;color:#0b1020;font-weight:900;font-size:20px}.brand h1{font-size:20px;margin:0}.brand p{margin:1px 0 0;color:var(--muted);font-size:12px}.tag{border:1px solid var(--line);border-radius:99px;padding:7px 11px;color:var(--accent);font-size:12px}.hero{margin:24px 0 20px}.eyebrow{color:var(--accent);font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:700}.hero h2{font-size:clamp(27px,5vw,42px);line-height:1.1;margin:8px 0}.hero p{color:var(--muted);max-width:650px;margin:0}.notice{border:1px solid #5b4b28;background:#282315;color:#f5d995;padding:13px 15px;border-radius:12px;margin:22px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(145deg,#172238,#111a2b);border:1px solid var(--line);border-radius:16px;padding:18px;min-height:125px}.card small{color:var(--muted)}.value{font-size:27px;font-weight:750;margin-top:8px}.section{margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}.section h3{margin:0 0 7px}.section p{color:var(--muted);margin:0}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.step{border:1px solid var(--line);border-radius:12px;padding:14px}.num{color:var(--accent);font-weight:800;font-size:12px}.step b{display:block;margin:5px 0}.step span{color:var(--muted);font-size:13px}footer{color:#74839d;font-size:12px;text-align:center;margin:24px 0 4px}
-    @media(max-width:700px){.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.top{align-items:flex-start}.tag{font-size:11px}}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1b3150 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.5 system-ui,Segoe UI,Arial,sans-serif}.wrap{max-width:900px;margin:auto;padding:28px 18px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#71e0bd,#83a9ff);display:grid;place-items:center;color:#0b1020;font-weight:900;font-size:20px}.brand h1{font-size:20px;margin:0}.brand p{margin:1px 0 0;color:var(--muted);font-size:12px}.tag{border:1px solid var(--line);border-radius:99px;padding:7px 11px;color:var(--accent);font-size:12px}.hero{margin:24px 0}.eyebrow{color:var(--accent);font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:700}.hero h2{font-size:clamp(27px,5vw,42px);line-height:1.1;margin:8px 0}.hero p{color:var(--muted);max-width:650px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:18px}.status{padding:12px 14px;border-radius:10px;background:#1b2940;color:#dbe8ff;margin:12px 0}.status.ok{background:#123329;color:#a9f0d4}.status.error{background:#3a2028;color:#ffc1ca}.form{display:grid;gap:12px;max-width:440px}label{display:grid;gap:6px;color:#cbd5e5}input{width:100%;background:#0b1221;border:1px solid var(--line);border-radius:9px;padding:12px;color:var(--text);font:inherit}button{border:0;border-radius:9px;padding:12px 16px;background:var(--accent);color:#07151a;font-weight:750;cursor:pointer}button.secondary{background:#26334b;color:var(--text)}button:disabled{opacity:.55;cursor:wait}.muted{color:var(--muted);font-size:13px}.hidden{display:none}footer{color:#74839d;font-size:12px;text-align:center;margin:24px 0 4px}
   </style>
 </head>
 <body><main class="wrap">
-  <header class="top"><div class="brand"><div class="logo">M</div><div><h1>Meu Descanso</h1><p>Organização de escalas e folgas</p></div></div><span class="tag">PRÉVIA DO PROJETO</span></header>
+  <header class="top"><div class="brand"><div class="logo">M</div><div><h1>Meu Descanso</h1><p>Organização de escalas e folgas</p></div></div><span class="tag">ACESSO À PLATAFORMA</span></header>
   <section class="hero"><div class="eyebrow">Gestão simples • Escala 5x2</div><h2>Seu descanso,<br>bem organizado.</h2><p>Uma plataforma para organizar equipes, filiais, escalas e histórico de folgas em um só lugar.</p></section>
-  <div class="notice"><b>Versão inicial:</b> esta página é apenas a estrutura visual. Login, banco de dados, permissões, sincronização e notificações ainda serão configurados.</div>
-  <section class="grid" aria-label="Módulos planejados"><article class="card"><small>Organização</small><div class="value">Escalas 5x2</div><small>Cadastro manual de folgas</small></article><article class="card"><small>Estrutura</small><div class="value">Filiais</div><small>Administração por unidade</small></article><article class="card"><small>Controle</small><div class="value">Histórico</div><small>Registro de alterações</small></article></section>
-  <section class="section"><h3>O que estamos construindo</h3><p>O acesso será separado por perfil: administrador geral, administrador de filial e funcionário.</p><div class="steps"><div class="step"><div class="num">01 / ADMINISTRAÇÃO</div><b>Gerenciar equipes</b><span>Cadastrar funcionários e organizar filiais.</span></div><div class="step"><div class="num">02 / ESCALAS</div><b>Planejar folgas</b><span>Visualizar calendário mensal e escala individual.</span></div><div class="step"><div class="num">03 / ACOMPANHAMENTO</div><b>Consultar alterações</b><span>Manter histórico e avisos de mudanças.</span></div></div></section>
+  <section class="panel">
+    <h3>Entrar no Meu Descanso</h3>
+    <p class="muted">Use o e-mail e a senha fornecidos pelo administrador. O cadastro de usuários será feito pelo administrador, não por esta tela.</p>
+    <div id="connection" class="status">Verificando configuração de conexão…</div>
+    <form id="loginForm" class="form hidden">
+      <label>E-mail<input id="email" type="email" autocomplete="username" required></label>
+      <label>Senha<input id="password" type="password" autocomplete="current-password" required></label>
+      <button id="loginButton" type="submit">Entrar</button>
+    </form>
+    <div id="signedIn" class="hidden">
+      <div class="status ok" id="sessionInfo">Sessão ativa.</div>
+      <button id="logoutButton" class="secondary" type="button">Sair</button>
+    </div>
+    <p class="muted">Se você é o administrador e ainda não recebeu um acesso, aguarde a configuração inicial da conta principal.</p>
+  </section>
   <footer>Meu Descanso • Projeto em desenvolvimento</footer>
-</main><script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));}</script></body></html>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="./config.js"></script>
+<script>
+(async()=>{
+ const status=document.getElementById('connection'), form=document.getElementById('loginForm'), signed=document.getElementById('signedIn');
+ const url=window.MEU_DESCANSO_SUPABASE_URL, key=window.MEU_DESCANSO_SUPABASE_PUBLISHABLE_KEY;
+ if(!window.supabase?.createClient){status.className='status error';status.textContent='Não foi possível carregar a biblioteca de conexão. Atualize a página e tente novamente.';return;}
+ if(!url||url.includes('COLE_AQUI')||!key||key.includes('COLE_AQUI')){status.className='status error';status.textContent='A conexão ainda não foi configurada. O administrador precisa preencher o arquivo config.js.';return;}
+ let client;
+ try{client=window.supabase.createClient(url,key);const {data,error}=await client.auth.getSession();if(error)throw error;
+   status.className='status ok';status.textContent='Conexão com o serviço de autenticação configurada.';
+   if(data.session){form.classList.add('hidden');signed.classList.remove('hidden');document.getElementById('sessionInfo').textContent='Sessão ativa para '+(data.session.user.email||'usuário autenticado')+'.';}
+   else form.classList.remove('hidden');
+ }catch(e){status.className='status error';status.textContent='Falha ao verificar a conexão: '+(e.message||'erro desconhecido');return;}
+ form.addEventListener('submit',async ev=>{ev.preventDefault();const btn=document.getElementById('loginButton');btn.disabled=true;btn.textContent='Entrando…';
+   const {error}=await client.auth.signInWithPassword({email:document.getElementById('email').value.trim(),password:document.getElementById('password').value});
+   btn.disabled=false;btn.textContent='Entrar';if(error){status.className='status error';status.textContent='Não foi possível entrar: '+error.message;return;}location.reload();
+ });
+ document.getElementById('logoutButton').addEventListener('click',async()=>{await client.auth.signOut();location.reload();});
+})();
+</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));}</script>
+</body></html>
